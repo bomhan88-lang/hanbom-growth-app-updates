@@ -1,9 +1,9 @@
 {
-  "version": "2.3.154",
-  "releaseDate": "2026-11-24",
+  "version": "2.3.155",
+  "releaseDate": "2026-12-11",
   "downloadUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/latest/download/update.zip",
-  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.154/HanbomGrowth-Setup-2.3.154.exe",
-  "sha256": "0b3b9627d4e24357a2acbdd55d94caae0bb94781ff0624aeeb5fb663d0b1aa72",
-  "installerSha256": "307966779119209c29fbb78fd853a914453caa2e28d63b44882c48b5fd2ea174",
-  "releaseNotes": "쿠팡 Wing 문자인증이 필요하면 오늘도 한봄 자동화전광판에 사업자별로 알림, 인증 뒤 자동 해제"
+  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.155/HanbomGrowth-Setup-2.3.155.exe",
+  "sha256": "6460c7df3f4943b8d2c9f125e533a565e794cd02f11162f236d239c7f8989322",
+  "installerSha256": "f7e927d1b974313554b8e9ff9746e3a79fdfcb796eef0577cdfb4b353763e264",
+  "releaseNotes": "입고(그로스입고·회송) 수집 사용 가능 — 예약 설정에서 사업자별 '입고'를 켜거나 입고 수집 탭에서 실행"
 }
