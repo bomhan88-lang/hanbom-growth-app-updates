@@ -1,9 +1,9 @@
 {
-  "version": "2.3.157",
+  "version": "2.3.158",
   "releaseDate": "2026-12-11",
   "downloadUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/latest/download/update.zip",
-  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.157/HanbomGrowth-Setup-2.3.157.exe",
-  "sha256": "9b991791226eddaeacf5ab71c9e797d51890b43c7b65a5e73741e7388dd24ae0",
-  "installerSha256": "8a44f6ae92c8fd72baa14a39d33e625deb91530cb9945f6caf1f4370c5a2b2d2",
-  "releaseNotes": "밀크런 정산: 쿠팡이 오류(500)를 주는 달은 건너뛰고 나머지 달 밀크런비를 계속 가져옴"
+  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.158/HanbomGrowth-Setup-2.3.158.exe",
+  "sha256": "e3201cfaabc3eb3a3d2fb852e5aea97e8d75db6a990139bb237cdafc95737121",
+  "installerSha256": "2f4ae89557410bddf169b91f795d527a74c3d1f60bc3ad037fa2f72899e1bf8d",
+  "releaseNotes": "입고 수집을 린플러스와 같이 최근 입고 150건(3페이지)만 읽도록 변경 — 큰 사업자도 저장 시간 초과 없이 반영"
 }
