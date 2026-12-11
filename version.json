@@ -1,9 +1,9 @@
 {
-  "version": "2.3.158",
+  "version": "2.3.159",
   "releaseDate": "2026-12-11",
   "downloadUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/latest/download/update.zip",
-  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.158/HanbomGrowth-Setup-2.3.158.exe",
-  "sha256": "e3201cfaabc3eb3a3d2fb852e5aea97e8d75db6a990139bb237cdafc95737121",
-  "installerSha256": "2f4ae89557410bddf169b91f795d527a74c3d1f60bc3ad037fa2f72899e1bf8d",
-  "releaseNotes": "입고 수집을 린플러스와 같이 최근 입고 150건(3페이지)만 읽도록 변경 — 큰 사업자도 저장 시간 초과 없이 반영"
+  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.159/HanbomGrowth-Setup-2.3.159.exe",
+  "sha256": "63cb4b0aea331db4a4ea5d1137f3bc72dab5c9c8a99e94a57dd80928f1b57e5f",
+  "installerSha256": "a7fdd6807544acbf968973bd5771aaef5e967a495b7f6a0f2b9cba0c61510f27",
+  "releaseNotes": "예약 수집 시각을 여러 개(최대 6개) 정할 수 있음 · 입고는 최근 150건만 읽음"
 }
