@@ -1,9 +1,9 @@
 {
-  "version": "2.3.159",
+  "version": "2.3.160",
   "releaseDate": "2026-12-11",
   "downloadUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/latest/download/update.zip",
-  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.159/HanbomGrowth-Setup-2.3.159.exe",
-  "sha256": "63cb4b0aea331db4a4ea5d1137f3bc72dab5c9c8a99e94a57dd80928f1b57e5f",
-  "installerSha256": "a7fdd6807544acbf968973bd5771aaef5e967a495b7f6a0f2b9cba0c61510f27",
-  "releaseNotes": "예약 수집 시각을 여러 개(최대 6개) 정할 수 있음 · 입고는 최근 150건만 읽음"
+  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.160/HanbomGrowth-Setup-2.3.160.exe",
+  "sha256": "3b03671cca0893e92f414042e7c7cbee17d895d2105562c3b728eea16abc8855",
+  "installerSha256": "33b6cf66a89e11b521f68ce2eb9e957b37664f80bef2fc37a3d6aa824e05193a",
+  "releaseNotes": "밀크런 정산을 린플러스와 같이 1쪽부터 읽어 밀크런비 수집 · 예약 시각 여러 개 · 입고 최근 150건"
 }
