@@ -1,9 +1,9 @@
 {
-  "version": "2.3.155",
+  "version": "2.3.156",
   "releaseDate": "2026-12-11",
   "downloadUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/latest/download/update.zip",
-  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.155/HanbomGrowth-Setup-2.3.155.exe",
-  "sha256": "6460c7df3f4943b8d2c9f125e533a565e794cd02f11162f236d239c7f8989322",
-  "installerSha256": "f7e927d1b974313554b8e9ff9746e3a79fdfcb796eef0577cdfb4b353763e264",
-  "releaseNotes": "입고(그로스입고·회송) 수집 사용 가능 — 예약 설정에서 사업자별 '입고'를 켜거나 입고 수집 탭에서 실행"
+  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.156/HanbomGrowth-Setup-2.3.156.exe",
+  "sha256": "4ea367380d6094ea25a82dd8bc4e8fb85fff469c1df995ab2f0c4c6f10b80d57",
+  "installerSha256": "d5555548ced08c13e00f897a33b93d5e99a0a6c201913d8ff914fddc4e260689",
+  "releaseNotes": "입고 수집 '입고 전체 건수 확인필요' 오류 수정 — 쿠팡 응답에 전체 건수가 없어도 끝까지 읽음, 밀크런 정산 오류는 입고 저장을 막지 않음"
 }
