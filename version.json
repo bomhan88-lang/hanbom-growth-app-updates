@@ -1,9 +1,9 @@
 {
-  "version": "2.3.156",
+  "version": "2.3.157",
   "releaseDate": "2026-12-11",
   "downloadUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/latest/download/update.zip",
-  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.156/HanbomGrowth-Setup-2.3.156.exe",
-  "sha256": "4ea367380d6094ea25a82dd8bc4e8fb85fff469c1df995ab2f0c4c6f10b80d57",
-  "installerSha256": "d5555548ced08c13e00f897a33b93d5e99a0a6c201913d8ff914fddc4e260689",
-  "releaseNotes": "입고 수집 '입고 전체 건수 확인필요' 오류 수정 — 쿠팡 응답에 전체 건수가 없어도 끝까지 읽음, 밀크런 정산 오류는 입고 저장을 막지 않음"
+  "installerUrl": "https://github.com/bomhan88-lang/hanbom-growth-app-updates/releases/download/v2.3.157/HanbomGrowth-Setup-2.3.157.exe",
+  "sha256": "9b991791226eddaeacf5ab71c9e797d51890b43c7b65a5e73741e7388dd24ae0",
+  "installerSha256": "8a44f6ae92c8fd72baa14a39d33e625deb91530cb9945f6caf1f4370c5a2b2d2",
+  "releaseNotes": "밀크런 정산: 쿠팡이 오류(500)를 주는 달은 건너뛰고 나머지 달 밀크런비를 계속 가져옴"
 }
